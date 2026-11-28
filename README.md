@@ -136,6 +136,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [0042-trapping-rain-water](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0042-trapping-rain-water) |
 | [0085-maximal-rectangle](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0085-maximal-rectangle) |
 | [0094-binary-tree-inorder-traversal](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0094-binary-tree-inorder-traversal) |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0145-binary-tree-postorder-traversal) |
 | [0224-basic-calculator](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0224-basic-calculator) |
@@ -364,6 +365,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 ## Linked List
 |  |
 | ------- |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0707-design-linked-list](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0707-design-linked-list) |
 ## Design
 |  |
@@ -381,6 +383,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [0110-balanced-binary-tree](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0112-path-sum) |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0145-binary-tree-postorder-traversal) |
 | [0543-diameter-of-binary-tree](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0543-diameter-of-binary-tree) |
@@ -395,6 +398,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [0110-balanced-binary-tree](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0112-path-sum) |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0145-binary-tree-postorder-traversal) |
 | [0543-diameter-of-binary-tree](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0543-diameter-of-binary-tree) |
@@ -411,6 +415,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [0110-balanced-binary-tree](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0112-path-sum) |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0145-binary-tree-postorder-traversal) |
 | [0543-diameter-of-binary-tree](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0543-diameter-of-binary-tree) |
