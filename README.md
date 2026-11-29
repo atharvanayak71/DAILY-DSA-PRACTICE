@@ -387,6 +387,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [0144-binary-tree-preorder-traversal](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0145-binary-tree-postorder-traversal) |
 | [0543-diameter-of-binary-tree](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0543-diameter-of-binary-tree) |
+| [0572-subtree-of-another-tree](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0572-subtree-of-another-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0637-average-of-levels-in-binary-tree) |
 ## Depth-First Search
 |  |
@@ -402,6 +403,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [0144-binary-tree-preorder-traversal](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0145-binary-tree-postorder-traversal) |
 | [0543-diameter-of-binary-tree](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0543-diameter-of-binary-tree) |
+| [0572-subtree-of-another-tree](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0572-subtree-of-another-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0637-average-of-levels-in-binary-tree) |
 ## Binary Tree
 |  |
@@ -419,6 +421,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [0144-binary-tree-preorder-traversal](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0145-binary-tree-postorder-traversal) |
 | [0543-diameter-of-binary-tree](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0543-diameter-of-binary-tree) |
+| [0572-subtree-of-another-tree](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0572-subtree-of-another-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0637-average-of-levels-in-binary-tree) |
 ## Breadth-First Search
 |  |
@@ -435,4 +438,12 @@ I believe in consistency over intensity. Every problem solved is another step to
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0543-diameter-of-binary-tree) |
+## String Matching
+|  |
+| ------- |
+| [0572-subtree-of-another-tree](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0572-subtree-of-another-tree) |
+## Hash Function
+|  |
+| ------- |
+| [0572-subtree-of-another-tree](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0572-subtree-of-another-tree) |
 <!---LeetCode Topics End-->
