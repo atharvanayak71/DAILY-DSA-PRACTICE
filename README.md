@@ -127,6 +127,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [0227-basic-calculator-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0227-basic-calculator-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0389-find-the-difference) |
+| [0402-remove-k-digits](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0402-remove-k-digits) |
 | [0451-sort-characters-by-frequency](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0451-sort-characters-by-frequency) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -143,6 +144,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [0145-binary-tree-postorder-traversal](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0145-binary-tree-postorder-traversal) |
 | [0224-basic-calculator](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0227-basic-calculator-ii) |
+| [0402-remove-k-digits](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0402-remove-k-digits) |
 | [0503-next-greater-element-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0735-asteroid-collision) |
 | [0946-validate-stack-sequences](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0946-validate-stack-sequences) |
@@ -264,6 +266,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | ------- |
 | [0042-trapping-rain-water](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0042-trapping-rain-water) |
 | [0085-maximal-rectangle](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0085-maximal-rectangle) |
+| [0402-remove-k-digits](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0402-remove-k-digits) |
 | [0503-next-greater-element-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0503-next-greater-element-ii) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -325,6 +328,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 ## Greedy
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0410-split-array-largest-sum) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Prefix Sum
