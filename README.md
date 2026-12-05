@@ -122,6 +122,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [2149-rearrange-array-elements-by-sign](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## String
 |  |
 | ------- |
@@ -135,6 +136,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
@@ -155,6 +157,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [1441-build-an-array-with-stack-operations](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1441-build-an-array-with-stack-operations) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Math
 |  |
 | ------- |
