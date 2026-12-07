@@ -22,7 +22,7 @@ class Solution {
             }
             if(k<0){
                 copy[i] = negSum;
-                negSum = negSum - code[Math.floorMod(n+k+i,n)] + code[i];
+                negSum = negSum - code[(n+k+i)%n] + code[i];
             }
             if(k==0){
                 copy[i] = 0;
