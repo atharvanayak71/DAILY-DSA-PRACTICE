@@ -129,6 +129,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0125-valid-palindrome) |
 | [0224-basic-calculator](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0227-basic-calculator-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0387-first-unique-character-in-a-string) |
@@ -203,6 +204,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [0015-3sum](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0018-4sum) |
 | [0042-trapping-rain-water](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0042-trapping-rain-water) |
+| [0125-valid-palindrome](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0189-rotate-array) |
 | [0349-intersection-of-two-arrays](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0350-intersection-of-two-arrays-ii) |
