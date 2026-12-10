@@ -99,6 +99,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [2022-convert-1d-array-into-2d-array](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2256-minimum-average-difference](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2295-replace-elements-in-an-array) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2733-neither-minimum-nor-maximum](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2733-neither-minimum-nor-maximum) |
@@ -125,6 +126,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [2022-convert-1d-array-into-2d-array](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## String
@@ -197,6 +199,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [0451-sort-characters-by-frequency](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0974-subarray-sums-divisible-by-k) |
+| [2295-replace-elements-in-an-array](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2295-replace-elements-in-an-array) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2965-find-missing-and-repeated-values](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2965-find-missing-and-repeated-values) |
 ## Two Pointers
