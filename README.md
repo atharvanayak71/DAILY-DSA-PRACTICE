@@ -101,6 +101,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [2256-minimum-average-difference](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2295-replace-elements-in-an-array) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2733-neither-minimum-nor-maximum](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2733-neither-minimum-nor-maximum) |
 | [2965-find-missing-and-repeated-values](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2965-find-missing-and-repeated-values) |
@@ -201,6 +202,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [0974-subarray-sums-divisible-by-k](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0974-subarray-sums-divisible-by-k) |
 | [2295-replace-elements-in-an-array](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2295-replace-elements-in-an-array) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2965-find-missing-and-repeated-values](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2965-find-missing-and-repeated-values) |
 ## Two Pointers
 |  |
@@ -335,6 +337,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [0239-sliding-window-maximum](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0239-sliding-window-maximum) |
 | [0643-maximum-average-subarray-i](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0643-maximum-average-subarray-i) |
 | [1652-defuse-the-bomb](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1652-defuse-the-bomb) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3364-minimum-positive-sum-subarray](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3364-minimum-positive-sum-subarray) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Queue
