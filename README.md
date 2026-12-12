@@ -77,6 +77,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [0410-split-array-largest-sum](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0410-split-array-largest-sum) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0485-max-consecutive-ones](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0485-max-consecutive-ones) |
 | [0503-next-greater-element-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0503-next-greater-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0643-maximum-average-subarray-i) |
