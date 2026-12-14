@@ -145,6 +145,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [0402-remove-k-digits](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0402-remove-k-digits) |
 | [0451-sort-characters-by-frequency](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0451-sort-characters-by-frequency) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
+| [1768-merge-strings-alternately](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1768-merge-strings-alternately) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -221,6 +222,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [0344-reverse-string](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0350-intersection-of-two-arrays-ii) |
+| [1768-merge-strings-alternately](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1768-merge-strings-alternately) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [3884-first-matching-character-from-both-ends](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3884-first-matching-character-from-both-ends) |
