@@ -62,6 +62,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [0053-maximum-subarray](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0053-maximum-subarray) |
 | [0078-subsets](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0078-subsets) |
 | [0085-maximal-rectangle](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0085-maximal-rectangle) |
+| [0136-single-number](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0137-single-number-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0189-rotate-array](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0189-rotate-array) |
@@ -339,6 +340,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 |  |
 | ------- |
 | [0078-subsets](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0078-subsets) |
+| [0136-single-number](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0137-single-number-ii) |
 | [0268-missing-number](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0389-find-the-difference) |
