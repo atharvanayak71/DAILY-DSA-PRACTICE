@@ -184,6 +184,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [0189-rotate-array](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0189-rotate-array) |
 | [0224-basic-calculator](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0227-basic-calculator-ii) |
+| [0231-power-of-two](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -342,6 +343,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [0078-subsets](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0137-single-number-ii) |
+| [0231-power-of-two](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0389-find-the-difference) |
 | [0461-hamming-distance](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0461-hamming-distance) |
@@ -394,6 +396,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | ------- |
 | [0050-powx-n](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0050-powx-n) |
 | [0224-basic-calculator](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0224-basic-calculator) |
+| [0231-power-of-two](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0509-fibonacci-number) |
 ## Number Theory
 |  |
