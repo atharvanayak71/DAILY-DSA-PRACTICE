@@ -115,6 +115,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [4031-find-all-numbers-disappeared-in-an-array-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/4031-find-all-numbers-disappeared-in-an-array-ii) |
 ## Matrix
 |  |
 | ------- |
@@ -255,6 +256,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1552-magnetic-force-between-two-balls](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1552-magnetic-force-between-two-balls) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1870-minimum-speed-to-arrive-on-time) |
+| [4031-find-all-numbers-disappeared-in-an-array-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/4031-find-all-numbers-disappeared-in-an-array-ii) |
 ## Sorting
 |  |
 | ------- |
@@ -276,6 +278,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [2567-minimum-score-by-changing-two-elements](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2733-neither-minimum-nor-maximum](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2733-neither-minimum-nor-maximum) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [4031-find-all-numbers-disappeared-in-an-array-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/4031-find-all-numbers-disappeared-in-an-array-ii) |
 ## Queue
 |  |
 | ------- |
