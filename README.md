@@ -100,6 +100,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [1652-defuse-the-bomb](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1652-defuse-the-bomb) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [1920-build-array-from-permutation](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1920-build-array-from-permutation) |
+| [1980-find-unique-binary-string](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1980-find-unique-binary-string) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2256-minimum-average-difference](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2256-minimum-average-difference) |
@@ -148,6 +149,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [0451-sort-characters-by-frequency](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0451-sort-characters-by-frequency) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1768-merge-strings-alternately](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1768-merge-strings-alternately) |
+| [1980-find-unique-binary-string](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1980-find-unique-binary-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -211,6 +213,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [0451-sort-characters-by-frequency](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1980-find-unique-binary-string](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1980-find-unique-binary-string) |
 | [2295-replace-elements-in-an-array](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2295-replace-elements-in-an-array) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -420,6 +423,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [0077-combinations](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0078-subsets) |
 | [0113-path-sum-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0113-path-sum-ii) |
+| [1980-find-unique-binary-string](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1980-find-unique-binary-string) |
 ## Linked List
 |  |
 | ------- |
