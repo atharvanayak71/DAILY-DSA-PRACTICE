@@ -5,7 +5,6 @@ class Solution {
         
         for(int kela : piles){
             high = Math.max(high, kela);
-            low = Math.min(low, kela);
         }
         int ans = high;
         while(low<=high){
@@ -22,8 +21,8 @@ class Solution {
         
         private boolean KHA_LEGI(int[] piles, int h, int k){
             long hours = 0;
-            for(int kela : piles){
-                hours += (kela + k - 1)/k;
+            for(int i : piles){
+                hours += (i + k - 1)/k;
             }
         return hours <= h;
     }
