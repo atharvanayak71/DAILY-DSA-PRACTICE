@@ -183,6 +183,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0062-unique-paths) |
@@ -408,6 +409,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0050-powx-n) |
 | [0224-basic-calculator](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0231-power-of-two) |
@@ -438,6 +440,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0002-add-two-numbers) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0707-design-linked-list](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0707-design-linked-list) |
 ## Design
