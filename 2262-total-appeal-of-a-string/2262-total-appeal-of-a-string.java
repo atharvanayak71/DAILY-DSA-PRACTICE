@@ -6,11 +6,12 @@ class Solution {
         long result = 0;
 
         for(int i=0; i<n; i++){
-            int idx = s.charAt(i)-'a';
-            int lastIdx = last[idx];
+            int ch = s.charAt(i)-'a';
+            int leftStart = i - last[ch];
+            int rightEnd = n-i;
 
-            result += (long) (i-lastIdx) * (n-i);
-            last[idx] = i;
+            result += (long) (leftStart) * (rightEnd);
+            last[ch] = i;
         }
         return result;
     }
