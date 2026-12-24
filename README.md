@@ -161,6 +161,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3794-reverse-string-prefix](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
@@ -245,6 +246,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
+| [3794-reverse-string-prefix](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
