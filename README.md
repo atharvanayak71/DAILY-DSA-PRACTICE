@@ -92,6 +92,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [0974-subarray-sums-divisible-by-k](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1089-duplicate-zeros](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1089-duplicate-zeros) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1441-build-an-array-with-stack-operations](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1441-build-an-array-with-stack-operations) |
@@ -242,6 +243,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [0344-reverse-string](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0350-intersection-of-two-arrays-ii) |
+| [1089-duplicate-zeros](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1089-duplicate-zeros) |
 | [1768-merge-strings-alternately](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1768-merge-strings-alternately) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2149-rearrange-array-elements-by-sign) |
