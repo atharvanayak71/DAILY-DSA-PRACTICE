@@ -119,6 +119,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3842-toggle-light-bulbs) |
 | [4031-find-all-numbers-disappeared-in-an-array-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/4031-find-all-numbers-disappeared-in-an-array-ii) |
 ## Matrix
 |  |
@@ -141,6 +142,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [2295-replace-elements-in-an-array](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -231,6 +233,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2965-find-missing-and-repeated-values](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2965-find-missing-and-repeated-values) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -296,6 +299,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [2733-neither-minimum-nor-maximum](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2733-neither-minimum-nor-maximum) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3842-toggle-light-bulbs) |
 | [4031-find-all-numbers-disappeared-in-an-array-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/4031-find-all-numbers-disappeared-in-an-array-ii) |
 ## Queue
 |  |
