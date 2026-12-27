@@ -143,6 +143,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [3360-stone-removal-game](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -166,6 +167,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [3561-resulting-string-after-adjacent-removals](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3794-reverse-string-prefix](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -212,6 +214,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [3360-stone-removal-game](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3360-stone-removal-game) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
