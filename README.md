@@ -203,6 +203,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [0231-power-of-two](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0507-perfect-number](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0507-perfect-number) |
@@ -560,4 +561,8 @@ I believe in consistency over intensity. Every problem solved is another step to
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
