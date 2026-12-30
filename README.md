@@ -157,6 +157,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [0451-sort-characters-by-frequency](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0451-sort-characters-by-frequency) |
 | [0680-valid-palindrome-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0680-valid-palindrome-ii) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
+| [1678-goal-parser-interpretation](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1678-goal-parser-interpretation) |
 | [1768-merge-strings-alternately](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1768-merge-strings-alternately) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1980-find-unique-binary-string](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1980-find-unique-binary-string) |
