@@ -268,6 +268,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [0069-sqrtx](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0268-missing-number](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -573,4 +574,8 @@ I believe in consistency over intensity. Every problem solved is another step to
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
