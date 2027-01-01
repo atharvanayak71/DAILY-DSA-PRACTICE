@@ -82,6 +82,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0485-max-consecutive-ones) |
 | [0503-next-greater-element-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0503-next-greater-element-ii) |
+| [0518-coin-change-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0518-coin-change-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0704-binary-search) |
@@ -335,6 +336,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [0213-house-robber-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0213-house-robber-ii) |
 | [0410-split-array-largest-sum](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0509-fibonacci-number) |
+| [0518-coin-change-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0518-coin-change-ii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2262-total-appeal-of-a-string](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2262-total-appeal-of-a-string) |
 ## Monotonic Stack
@@ -578,4 +580,12 @@ I believe in consistency over intensity. Every problem solved is another step to
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0278-first-bad-version) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0518-coin-change-ii) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->
