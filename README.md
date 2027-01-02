@@ -149,6 +149,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0125-valid-palindrome) |
+| [0205-isomorphic-strings](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0205-isomorphic-strings) |
 | [0224-basic-calculator](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0227-basic-calculator-ii) |
 | [0344-reverse-string](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0344-reverse-string) |
@@ -223,6 +224,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 ## Hash Table
 |  |
 | ------- |
+| [0205-isomorphic-strings](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0347-top-k-frequent-elements) |
