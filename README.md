@@ -160,6 +160,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1678-goal-parser-interpretation](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1678-goal-parser-interpretation) |
 | [1768-merge-strings-alternately](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1768-merge-strings-alternately) |
+| [1796-second-largest-digit-in-a-string](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1796-second-largest-digit-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1980-find-unique-binary-string](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1980-find-unique-binary-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -233,6 +234,7 @@ I believe in consistency over intensity. Every problem solved is another step to
 | [0560-subarray-sum-equals-k](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1796-second-largest-digit-in-a-string](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1796-second-largest-digit-in-a-string) |
 | [1980-find-unique-binary-string](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/1980-find-unique-binary-string) |
 | [2262-total-appeal-of-a-string](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/atharvanayak71/DAILY-DSA-PRACTICE/tree/master/2295-replace-elements-in-an-array) |
